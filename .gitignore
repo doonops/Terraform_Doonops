@@ -1,10 +1,11 @@
-# Terraform files
-.terraform/
-*.tfstate
-*.tfstate.*
-crash.log
+# Terraform file
+
 override.tf
 override.tf.json
 terraform.tfvars
 terraform.tfvars.json
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
 
